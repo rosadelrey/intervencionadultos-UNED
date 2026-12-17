@@ -134,7 +134,7 @@ table.guia td:nth-child(2){width:22%}
 .mapa{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .mapa table.guia td:first-child{width:15%}
 /* cuadro general */
-.wrap.wide{max-width:none}
+.wrap.wide{max-width:1600px}
 .cg-hero{margin-top:22px;border-radius:20px;padding:24px 28px;background:linear-gradient(120deg,#efeafc,#eaf0fc 45%,#e6f5f2);border:1px solid var(--line)}
 .cg-hero h1{font-size:38px;letter-spacing:-.03em;margin:0 0 6px;line-height:1.1}
 .cg-hero p{margin:0;max-width:960px;color:#333}
@@ -661,7 +661,7 @@ function lqDraw(){
 function lqDraw2(m){m.querySelectorAll('.lq-o').forEach(b=>b.classList.toggle('sel',LQS.ans[+b.dataset.i]===+b.dataset.j));}
 
 function practicar(sub){
-  const m=document.getElementById('main'); m.classList.add('wide');
+  const m=document.getElementById('main'); m.classList.remove('wide');
   sub=sub||'casos';
   let h=`<div class="pr-head"><h1>Exámenes para practicar</h1><p>Exámenes de práctica con el formato de la UNED: 10 preguntas de tres alternativas, con la explicación de cada respuesta y la página del PDF donde está.</p>
   <div class="pr-sub"><button data-s="casos" class="${sub==='casos'?'on':''}">Casos clínicos (21)</button><button data-s="lect" class="${sub==='lect'?'on':''}">Examen teórico (10 lecturas)</button></div></div>`;
